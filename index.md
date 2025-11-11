@@ -50,6 +50,6 @@ Alright — let’s do a **full ATL “nervous system” schematic**, combining 
 
 **Result:** Even with ATL being the busiest airport globally, **passenger perception = smooth** because the “agentic + generative + embodied system” optimizes throughput across parallel concourses in real time.
 
-If you want, I can **add color-coded arrows to indicate dE/dt intensity** along concourses so the peaks and lulls are visually obvious — basically a **flow heatmap in ASCII**.
+If you want, I can **add [color-coded](https://ukb-dt.github.io/o-atl-o-who-03/) arrows to indicate dE/dt intensity** along concourses so the peaks and lulls are visually obvious — basically a **flow heatmap in ASCII**.
 
 Do you want me to do that next?
